@@ -1,0 +1,294 @@
+{
+  "title": "PIA Tema 7",
+  "preguntas": [
+    {
+      "id": "pia7-001",
+      "pregunta": "¿Qué tipo de arquitectura utilizan la mayoría de los LLM modernos?",
+      "respuestas": {
+        "a": "Redes neuronales convolucionales (CNN)",
+        "b": "Transformadores (Transformers)",
+        "c": "Máquinas de soporte vectorial (SVM)",
+        "d": "Redes neuronales recurrentes (RNN)"
+      },
+      "correcta": "b"
+    },
+    {
+      "id": "pia7-002",
+      "pregunta": "¿Qué es la Quantization en el contexto de los modelos de lenguaje?",
+      "respuestas": {
+        "a": "Un algoritmo para mejorar la creatividad del modelo en la generación de texto",
+        "b": "Una técnica de entrenamiento que aumenta la cantidad de datos utilizados",
+        "c": "Un método para incrementar la cantidad de parámetros en un modelo",
+        "d": "Un proceso para reducir la precisión numérica de los pesos del modelo"
+      },
+      "correcta": "d"
+    },
+    {
+      "id": "pia7-003",
+      "pregunta": "¿Qué es un embedding en el contexto de los modelos de lenguaje?",
+      "respuestas": {
+        "a": "Un algoritmo que traduce palabras a diferentes idiomas",
+        "b": "Una representación numérica densa de palabras o frases en un espacio vectorial de alta dimensión",
+        "c": "Un tipo de arquitectura de red neuronal utilizada para generar texto",
+        "d": "Un proceso que genera sinónimos de las palabras en un conjunto de datos"
+      },
+      "correcta": "b"
+    },
+    {
+      "id": "pia7-004",
+      "pregunta": "En los modelos de tipo LLM, la generación de la respuesta ocurre de manera iterativa, utilizando el token previamente generado como contexto para la predicción del siguiente.",
+      "respuestas": {
+        "a": "Verdadero",
+        "b": "Falso"
+      },
+      "correcta": "a"
+    },
+    {
+      "id": "pia7-005",
+      "pregunta": "¿Cuál de las siguientes afirmaciones sobre el entorno de ejecución T4 en Google Colab es correcta?",
+      "respuestas": {
+        "a": "El entorno T4 está optimizado para acelerar tareas de deep learning utilizando la tecnología CUDA de NVIDIA",
+        "b": "El entorno T4 solo permite el uso de CPU y no puede acceder a GPU ni TPU",
+        "c": "El entorno T4 es una opción exclusivamente disponible en versiones de pago de Google Colab",
+        "d": "El entorno T4 no es adecuado para tareas de entrenamiento de modelos de deep learning"
+      },
+      "correcta": "a"
+    },
+    {
+      "id": "pia7-006",
+      "pregunta": "Uno de los principales riesgos de la IA generativa es la generación de desinformación y propaganda, lo que puede afectar negativamente a la sociedad.",
+      "respuestas": {
+        "a": "Verdadero",
+        "b": "Falso"
+      },
+      "correcta": "a"
+    },
+    {
+      "id": "pia7-007",
+      "pregunta": "¿Qué hace el parámetro share=True en el método launch() de Gradio?",
+      "respuestas": {
+        "a": "Permite ejecutar la interfaz localmente",
+        "b": "Descarga la interfaz como una aplicación de escritorio",
+        "c": "Crea un enlace público temporal para acceder a la interfaz desde cualquier lugar",
+        "d": "Publica la interfaz en una red interna"
+      },
+      "correcta": "c"
+    },
+    {
+      "id": "pia7-008",
+      "pregunta": "¿Cuál es el impacto de aumentar la temperatura en la generación de texto de un modelo de lenguaje?",
+      "respuestas": {
+        "a": "No tiene impacto en la diversidad de las respuestas",
+        "b": "Hace que las respuestas sean más deterministas y repetitivas",
+        "c": "Hace que el modelo ignore completamente el contexto",
+        "d": "Hace que las respuestas sean más creativas y variadas"
+      },
+      "correcta": "d"
+    },
+    {
+      "id": "pia7-009",
+      "pregunta": "¿Cómo se define un token en los modelos de lenguaje?",
+      "respuestas": {
+        "a": "Una etiqueta que clasifica el tipo de texto analizado por el modelo",
+        "b": "Un código único utilizado para autenticar usuarios en sistemas de IA",
+        "c": "Un parámetro que determina la cantidad de datos que el modelo puede almacenar",
+        "d": "Un fragmento de texto que puede ser una palabra, parte de una palabra o un símbolo"
+      },
+      "correcta": "d"
+    },
+    {
+      "id": "pia7-010",
+      "pregunta": "¿Qué implica el proceso de \"fine-tuning\" en un modelo de lenguaje?",
+      "respuestas": {
+        "a": "Aumentar la cantidad de tokens que el modelo puede procesar",
+        "b": "Ajustar el hardware para mejorar el rendimiento",
+        "c": "Modificar los parámetros de entrenamiento para especializar el modelo en una tarea específica",
+        "d": "Hacer que el modelo sea más rápido reduciendo su tamaño"
+      },
+      "correcta": "c"
+    },
+    {
+      "id": "pia7-011",
+      "pregunta": "¿Qué tipo de fuentes de datos puede utilizar RAG para mejorar sus respuestas?",
+      "respuestas": {
+        "a": "Libros y documentos, pero no información en línea",
+        "b": "Solo datos generados por otros modelos de IA",
+        "c": "Documentos, bases de datos, APIs y fuentes en tiempo real",
+        "d": "Solo bases de datos internas"
+      },
+      "correcta": "c"
+    },
+    {
+      "id": "pia7-012",
+      "pregunta": "¿Cuál es una ventaja principal de aplicar Quantization a un modelo de lenguaje?",
+      "respuestas": {
+        "a": "Permite entrenar el modelo más rápidamente con menos datos",
+        "b": "Evita la necesidad de ajustar los hiperparámetros del modelo",
+        "c": "Reduce el uso de memoria y acelera la inferencia sin afectar significativamente la precisión",
+        "d": "Aumenta el tamaño del modelo para mejorar su rendimiento"
+      },
+      "correcta": "c"
+    },
+    {
+      "id": "pia7-013",
+      "pregunta": "¿Qué significa el término \"ventana de contexto\" en los LLM?",
+      "respuestas": {
+        "a": "La cantidad máxima de datos que un modelo puede procesar en una sola consulta",
+        "b": "La cantidad de usuarios simultáneos que puede manejar",
+        "c": "La cantidad de memoria RAM que necesita un modelo",
+        "d": "El tiempo que tarda en responder el modelo"
+      },
+      "correcta": "a"
+    },
+    {
+      "id": "pia7-014",
+      "pregunta": "¿Qué sucede cuando un texto supera la ventana de contexto del modelo?",
+      "respuestas": {
+        "a": "El modelo se bloquea y no responde",
+        "b": "El modelo usa toda la información sin restricciones",
+        "c": "El modelo descarta la parte más antigua del texto",
+        "d": "El modelo divide el texto en partes y las procesa por separado"
+      },
+      "correcta": "c"
+    },
+    {
+      "id": "pia7-015",
+      "pregunta": "Los modelos LLM pueden recordar información de conversaciones pasadas debido a que almacenan todo el historial de interacción en la base de datos.",
+      "respuestas": {
+        "a": "Verdadero",
+        "b": "Falso"
+      },
+      "correcta": "b"
+    },
+    {
+      "id": "pia7-016",
+      "pregunta": "¿Qué tipo de interfaz utiliza Ollama para interactuar con los modelos de IA?",
+      "respuestas": {
+        "a": "Una interfaz gráfica de usuario (GUI)",
+        "b": "Una interfaz de línea de comandos (CLI)",
+        "c": "Una aplicación móvil",
+        "d": "Una interfaz web"
+      },
+      "correcta": "b"
+    },
+    {
+      "id": "pia7-017",
+      "pregunta": "¿Cuál es el comando utilizado para ejecutar un modelo Llama en Ollama?",
+      "respuestas": {
+        "a": "ollama launch llama3.2",
+        "b": "ollama execute llama3.2",
+        "c": "ollama start llama3.2",
+        "d": "ollama run llama3.2"
+      },
+      "correcta": "d"
+    },
+    {
+      "id": "pia7-018",
+      "pregunta": "¿Qué valor de la clave \"role\" se utiliza para indicar una respuesta dada por el modelo?",
+      "respuestas": {
+        "a": "\"result\"",
+        "b": "\"answer\"",
+        "c": "\"response\"",
+        "d": "\"assistant\""
+      },
+      "correcta": "d"
+    },
+    {
+      "id": "pia7-019",
+      "pregunta": "¿Cuál de los siguientes NO es un benchmark común para evaluar LLMs?",
+      "respuestas": {
+        "a": "MMLU",
+        "b": "ARC",
+        "c": "DROP",
+        "d": "SPLM"
+      },
+      "correcta": "d"
+    },
+    {
+      "id": "pia7-020",
+      "pregunta": "¿Qué aspecto de la interacción con modelos de lenguaje mejora a través de un diseño efectivo de prompts?",
+      "respuestas": {
+        "a": "La calidad y relevancia de las respuestas",
+        "b": "El tiempo de entrenamiento",
+        "c": "La eficiencia energética del modelo",
+        "d": "La cantidad de datos almacenados"
+      },
+      "correcta": "a"
+    },
+    {
+      "id": "pia7-021",
+      "pregunta": "¿Cuál es el propósito principal de la ingeniería de prompts?",
+      "respuestas": {
+        "a": "Cambiar la estructura del modelo subyacente",
+        "b": "Optimizar la calidad y precisión de las respuestas generadas",
+        "c": "Mejorar la velocidad de procesamiento del modelo",
+        "d": "Reducir la memoria requerida por el modelo"
+      },
+      "correcta": "b"
+    },
+    {
+      "id": "pia7-022",
+      "pregunta": "¿Cuántos parámetros se estima que tiene GPT-4?",
+      "respuestas": {
+        "a": "1.7 billones",
+        "b": "117 millones",
+        "c": "1500 millones",
+        "d": "175000 millones"
+      },
+      "correcta": "a"
+    },
+    {
+      "id": "pia7-023",
+      "pregunta": "La integración de Hugging Face con Google Colab permite ejecutar modelos LLM sin necesidad de tener un hardware potente en el equipo local.",
+      "respuestas": {
+        "a": "Verdadero",
+        "b": "Falso"
+      },
+      "correcta": "a"
+    },
+    {
+      "id": "pia7-024",
+      "pregunta": "¿Qué se entiende por \"alucinación\" en los modelos de lenguaje?",
+      "respuestas": {
+        "a": "La generación de respuestas que parecen correctas pero son incorrectas o inventadas",
+        "b": "El uso de idiomas para las respuestas distintos al del prompt",
+        "c": "Un fallo del modelo que hace que no procese correctamente el texto",
+        "d": "Un estado en el que el modelo deja de responder"
+      },
+      "correcta": "a"
+    },
+    {
+      "id": "pia7-025",
+      "pregunta": "¿Qué es Retrieval-Augmented Generation (RAG)?",
+      "respuestas": {
+        "a": "Un método para reducir la cantidad de parámetros en los LLMs",
+        "b": "Un tipo de algoritmo de compresión de datos en modelos de lenguaje",
+        "c": "Una técnica que combina la recuperación de información con la generación de texto",
+        "d": "Un modelo que genera respuestas basadas solo en su entrenamiento previo"
+      },
+      "correcta": "c"
+    },
+    {
+      "id": "pia7-026",
+      "pregunta": "¿Cómo afecta el número de tokens procesados a la eficiencia de un LLM?",
+      "respuestas": {
+        "a": "Cuantos más tokens se procesen, menor será la precisión del modelo",
+        "b": "Afecta el costo computacional y el tiempo de respuesta del modelo",
+        "c": "No influye en el rendimiento del modelo",
+        "d": "Reduce la capacidad del modelo para generar texto coherente"
+      },
+      "correcta": "b"
+    },
+    {
+      "id": "pia7-027",
+      "pregunta": "¿Qué significa el término '3b' en el nombre de un modelo, como \"Llama-3.2-3b\"?",
+      "respuestas": {
+        "a": "La cantidad de tokens que puede procesar",
+        "b": "El número de capas en la red neuronal",
+        "c": "La versión de ese modelo",
+        "d": "La cantidad de parámetros en miles de millones"
+      },
+      "correcta": "d"
+    }
+  ]
+}

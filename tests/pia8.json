@@ -1,0 +1,305 @@
+{
+  "title": "PIA Tema 8",
+  "preguntas": [
+    {
+      "id": "pia8-001",
+      "pregunta": "¿Cómo se llama la metodología que creó Google para idear y crear proyectos?",
+      "respuestas": {
+        "a": "Design Sprint.",
+        "b": "Google Design.",
+        "c": "Design by Google.",
+        "d": "Thinking Sprint."
+      },
+      "correcta": "a"
+    },
+    {
+      "id": "pia8-002",
+      "pregunta": "¿Cuál es la plataforma que cuenta con un mayor número de datasets públicos actualmente?",
+      "respuestas": {
+        "a": "UCI.",
+        "b": "Ninguno de los anteriores.",
+        "c": "Kaggle.",
+        "d": "Windows."
+      },
+      "correcta": "c"
+    },
+    {
+      "id": "pia8-003",
+      "pregunta": "La metodología Scrum utiliza:",
+      "respuestas": {
+        "a": "Ciclos temporales largos.",
+        "b": "Ninguna de las anteriores.",
+        "c": "No tiene reglas respecto al tiempo.",
+        "d": "Ciclos temporales cortos."
+      },
+      "correcta": "d"
+    },
+    {
+      "id": "pia8-004",
+      "pregunta": "Existe un buscador de datasets que ha lanzado Facebook.",
+      "respuestas": {
+        "a": "Verdadero.",
+        "b": "Falso."
+      },
+      "correcta": "b"
+    },
+    {
+      "id": "pia8-005",
+      "pregunta": "Una vez desplegado, el modelo utilizará para sus predicciones:",
+      "respuestas": {
+        "a": "El modelo puede hacer predicciones sin necesidad de tener datos.",
+        "b": "Los datos de test que habíamos reservado.",
+        "c": "Una mezcla de datos nuevos con datos de entrenamiento, para que el modelo no hiperventile.",
+        "d": "Nuevos datos que vienen desde el cliente."
+      },
+      "correcta": "d"
+    },
+    {
+      "id": "pia8-006",
+      "pregunta": "¿Cuál es la primera fase del método Design Thinking?",
+      "respuestas": {
+        "a": "Empathize.",
+        "b": "Prototype.",
+        "c": "Test.",
+        "d": "Ideate."
+      },
+      "correcta": "a"
+    },
+    {
+      "id": "pia8-007",
+      "pregunta": "Se le puede pedir a una consultora que capte los datos que necesitamos, pero suele ser caro.",
+      "respuestas": {
+        "a": "Verdadero.",
+        "b": "Falso."
+      },
+      "correcta": "a"
+    },
+    {
+      "id": "pia8-008",
+      "pregunta": "¿En qué consiste el concepto de “open data” o datos abiertos?",
+      "respuestas": {
+        "a": "La administración y otras organizaciones comparten datos de sus estudios internos para que se puedan aprovechar por parte de la sociedad.",
+        "b": "Las empresas están obligadas por ley a exponer todos los datos de sus clientes de forma pública.",
+        "c": "Se abren por la mitad los datasets y nos quedamos solo con los datos centrales.",
+        "d": "Que los datos estén siempre en archivos de formato .open."
+      },
+      "correcta": "a"
+    },
+    {
+      "id": "pia8-009",
+      "pregunta": "Cada iteración en un proyecto gestionado con Scrum tiene que:",
+      "respuestas": {
+        "a": "Coincidir con un ciclo de facturación de la empresa.",
+        "b": "Proporcionar solo una parte del producto.",
+        "c": "Ser llevada a cabo por un equipo distinto al de la anterior iteración.",
+        "d": "Proporcionar un resultado completo."
+      },
+      "correcta": "d"
+    },
+    {
+      "id": "pia8-010",
+      "pregunta": "¿Qué caracteriza a las metodologías ágiles?",
+      "respuestas": {
+        "a": "Ya casi no se usan.",
+        "b": "Solo se pueden aplicar al entorno del deporte.",
+        "c": "El producto se va adaptando a las necesidades del cliente en sucesivas iteraciones del proyecto.",
+        "d": "Que las aplica gente muy entrenada."
+      },
+      "correcta": "c"
+    },
+    {
+      "id": "pia8-011",
+      "pregunta": "¿Qué elemento de la planificación de un proyecto nos indica que éste realmente sirve para lo que se necesitaba?",
+      "respuestas": {
+        "a": "Ninguno de los anteriores.",
+        "b": "Las tareas.",
+        "c": "Los objetivos.",
+        "d": "Los indicadores."
+      },
+      "correcta": "d"
+    },
+    {
+      "id": "pia8-012",
+      "pregunta": "Es recomendable repetir el proceso de entrenamiento con datos reales nuevos cada cierto tiempo para evitar que el modelo se desactualice y no haga buenas predicciones.",
+      "respuestas": {
+        "a": "Verdadero",
+        "b": "Falso"
+      },
+      "correcta": "a"
+    },
+    {
+      "id": "pia8-013",
+      "pregunta": "¿Cuál es el factor que condiciona la elección del algoritmo?",
+      "respuestas": {
+        "a": "El tiempo que hace que no lo usas.",
+        "b": "El problema que estamos tratando.",
+        "c": "El algoritmo favorito del jefe.",
+        "d": "El número máximo de parámetros que puede alojar."
+      },
+      "correcta": "b"
+    },
+    {
+      "id": "pia8-014",
+      "pregunta": "¿En qué entorno se llevan a cabo las pruebas de un proyecto?",
+      "respuestas": {
+        "a": "En el entorno de desarrollo.",
+        "b": "En una máquina virtual creada en el ordenador del informático.",
+        "c": "Ninguna de las anteriores.",
+        "d": "En el entorno API."
+      },
+      "correcta": "a"
+    },
+    {
+      "id": "pia8-015",
+      "pregunta": "La administración no comparte los datos de sus estudios bajo ningún concepto, pues iría contra la ley 12/1993 de la información de los estados.",
+      "respuestas": {
+        "a": "Verdadero",
+        "b": "Falso"
+      },
+      "correcta": "b"
+    },
+    {
+      "id": "pia8-016",
+      "pregunta": "¿Qué fracción de la carga de trabajo e importancia del proyecto representan los datos?",
+      "respuestas": {
+        "a": "80%",
+        "b": "60%",
+        "c": "20%.",
+        "d": "40%"
+      },
+      "correcta": "a"
+    },
+    {
+      "id": "pia8-017",
+      "pregunta": "Entre la aplicación cliente y el modelo, suele haber una etapa de procesamiento de los datos, para que entren al modelo en el formato adecuado.",
+      "respuestas": {
+        "a": "Verdadero",
+        "b": "Falso"
+      },
+      "correcta": "a"
+    },
+    {
+      "id": "pia8-018",
+      "pregunta": "¿Cuál de estas metodologías pertenece al Manifiesto “Agile”?",
+      "respuestas": {
+        "a": "Classical Design.",
+        "b": "Scrum.",
+        "c": "Wakanda.",
+        "d": "Neurodidáctica."
+      },
+      "correcta": "b"
+    },
+    {
+      "id": "pia8-019",
+      "pregunta": "¿Cuál es la primera fase del método Design Sprint?",
+      "respuestas": {
+        "a": "Define.",
+        "b": "Decide.",
+        "c": "Sketch.",
+        "d": "Understand."
+      },
+      "correcta": "d"
+    },
+    {
+      "id": "pia8-020",
+      "pregunta": "Para la monitorización del proyecto, se suelen utilizar los datos reales que usa el modelo ya entrenado para sus predicciones, así como las propias predicciones.",
+      "respuestas": {
+        "a": "Verdadero",
+        "b": "Falso"
+      },
+      "correcta": "a"
+    },
+    {
+      "id": "pia8-021",
+      "pregunta": "Las metodologías Design Thinking y Design Sprint ponen el foco en el marketing y ventas más que en la construcción del prototipo.",
+      "respuestas": {
+        "a": "Verdadero",
+        "b": "Falso"
+      },
+      "correcta": "b"
+    },
+    {
+      "id": "pia8-022",
+      "pregunta": "¿Qué es el “Design Thinking”?",
+      "respuestas": {
+        "a": "No existe ese concepto como tal.",
+        "b": "Es como se conoce actualmente al proceso de entrenar un modelo de inteligencia artificial.",
+        "c": "Es un nuevo algoritmo de generación de imágenes.",
+        "d": "Es una metodología para diseño y planificación de una solución."
+      },
+      "correcta": "d"
+    },
+    {
+      "id": "pia8-023",
+      "pregunta": "¿Qué es el “feature engineering” en la fase de diseño y programación de un modelo de machine learning?",
+      "respuestas": {
+        "a": "Es el conjunto de transformación que aplicamos a las variables de entrada para que la información pueda ser más clara o útil para el modelo.",
+        "b": "Es el proceso de búsqueda de un dataset por internet.",
+        "c": "Es la técnica que usamos para optimizar los hiper-parámetros de un modelo."
+      },
+      "correcta": "a"
+    },
+    {
+      "id": "pia8-024",
+      "pregunta": "Un proyecto bajo la filosofía “agile” es un proceso mediante el cual un equipo puede gestionar un proyecto dividiéndolo en varias etapas e involucrando la colaboración constante de las partes interesadas y una mejora e iteración continuas en cada etapa.",
+      "respuestas": {
+        "a": "Verdadero",
+        "b": "Falso"
+      },
+      "correcta": "a"
+    },
+    {
+      "id": "pia8-025",
+      "pregunta": "¿Cuál es la característica principal del método kanban?",
+      "respuestas": {
+        "a": "No se puede utilizar tecnología, todo debe hacerse con lápiz y papel.",
+        "b": "Ninguna de las anteriores.",
+        "c": "El trabajo se representa en tableros.",
+        "d": "Todo el proyecto debe llevarse a cabo en una semana."
+      },
+      "correcta": "c"
+    },
+    {
+      "id": "pia8-026",
+      "pregunta": "Las configuraciones “serverless” de los proveedores de computación en la nube no son adecuadas para alojar proyectos de inteligencia artificial.",
+      "respuestas": {
+        "a": "Verdadero",
+        "b": "Falso"
+      },
+      "correcta": "b"
+    },
+    {
+      "id": "pia8-027",
+      "pregunta": "¿Qué elemento de la planificación de un proyecto nos indica lo que se quiere conseguir?",
+      "respuestas": {
+        "a": "Ninguno de los anteriores.",
+        "b": "Los indicadores.",
+        "c": "Los objetivos.",
+        "d": "Las tareas."
+      },
+      "correcta": "c"
+    },
+    {
+      "id": "pia8-028",
+      "pregunta": "¿En qué consiste el web scrapping?",
+      "respuestas": {
+        "a": "Es una técnica para extraer información de una web concreta, mediante un script que imita la navegación de un humano.",
+        "b": "Es un tema de estilos muy común en los blogs actuales.",
+        "c": "Se da cuando una web tiene muchos bugs y salen todos de repente.",
+        "d": "Es una técnica para mejorar el posicionamiento de una web en buscadores."
+      },
+      "correcta": "a"
+    },
+    {
+      "id": "pia8-029",
+      "pregunta": "¿Qué elemento de la planificación de un proyecto nos indica qué trabajo hay que realizar y en qué fragmentos lo dividimos?",
+      "respuestas": {
+        "a": "Las tareas.",
+        "b": "Los indicadores.",
+        "c": "Ninguno de los anteriores.",
+        "d": "Los objetivos."
+      },
+      "correcta": "a"
+    }
+  ]
+}

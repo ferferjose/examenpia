@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Exámenes PIA</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main class="exam-app">
+      <section class="hero" aria-labelledby="page-title">
+        <div class="hero__content">
+          <p class="hero__eyebrow">Banco aleatorio PIA</p>
+          <h1 id="page-title">Exámenes de 30 preguntas sin repetir</h1>
+          <p class="hero__lead">Genera tests balanceados por tema, responde con corrección inmediata y controla cuántas preguntas quedan disponibles en la bolsa.</p>
+        </div>
+        <div class="hero__panel" aria-live="polite">
+          <span class="hero__metric" id="available-total">--</span>
+          <span class="hero__metric-label">preguntas disponibles</span>
+        </div>
+      </section>
+
+      <section class="controls" aria-label="Controles del examen">
+        <button class="button button--primary" id="new-exam-button" type="button">Nuevo examen</button>
+        <button class="button button--ghost" id="reset-button" type="button">Resetear bolsa</button>
+        <p class="controls__status" id="status-message" role="status">Cargando preguntas...</p>
+      </section>
+
+      <section class="topics" aria-labelledby="topics-title">
+        <div class="section-heading">
+          <h2 id="topics-title">Disponibilidad por tema</h2>
+          <p>El examen toma 6 preguntas aleatorias de cada tema.</p>
+        </div>
+        <div class="topics__grid" id="topics-grid"></div>
+      </section>
+
+      <section class="exam" id="exam-section" aria-labelledby="exam-title" hidden>
+        <div class="exam__header">
+          <div>
+            <p class="hero__eyebrow">Examen activo</p>
+            <h2 id="exam-title">30 preguntas</h2>
+          </div>
+          <div class="scoreboard" aria-live="polite">
+            <span><strong id="answered-count">0</strong>/30 respondidas</span>
+            <span><strong id="score-count">0</strong> aciertos</span>
+            <span><strong id="mistake-count">0</strong> errores</span>
+          </div>
+        </div>
+        <div class="progress" aria-hidden="true">
+          <span class="progress__bar" id="progress-bar"></span>
+        </div>
+        <div class="questions" id="questions-list"></div>
+      </section>
+
+      <section class="results" id="results-section" aria-labelledby="results-title" hidden>
+        <div class="section-heading">
+          <h2 id="results-title">Resultado final</h2>
+          <p id="results-summary"></p>
+        </div>
+        <div class="results__errors" id="errors-list"></div>
+      </section>
+    </main>
+
+    <template id="topic-card-template">
+      <article class="topic-card">
+        <div>
+          <h3></h3>
+          <p></p>
+        </div>
+        <span class="topic-card__count"></span>
+      </article>
+    </template>
+
+    <template id="question-template">
+      <article class="question-card">
+        <div class="question-card__topline">
+          <span class="question-card__number"></span>
+          <span class="question-card__topic"></span>
+        </div>
+        <h3></h3>
+        <div class="question-card__answers"></div>
+        <p class="question-card__feedback" aria-live="polite"></p>
+      </article>
+    </template>
+
+    <script src="app.js"></script>
+  </body>
+</html>

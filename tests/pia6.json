@@ -1,0 +1,317 @@
+{
+  "title": "PIA Tema 6",
+  "preguntas": [
+    {
+      "id": "pia6-001",
+      "pregunta": "¿Qué redes han revolucionado el campo del procesamiento de lenguaje natural?",
+      "respuestas": {
+        "a": "Redes Bayesianas.",
+        "b": "Redes de Pier-Lussac.",
+        "c": "Redes neuronales recurrentes.",
+        "d": "Redes neuronales convolucionales."
+      },
+      "correcta": "c"
+    },
+    {
+      "id": "pia6-002",
+      "pregunta": "¿Qué efecto tiene poner un parámetro strides = 2 en la capa convolucional?",
+      "respuestas": {
+        "a": "El filtro se irá desplazando saltando dos píxeles.",
+        "b": "Ninguna de las anteriores.",
+        "c": "El filtro tendrá dimensiones 2x2.",
+        "d": "El mapa de salida será de dimensiones 2x2."
+      },
+      "correcta": "a"
+    },
+    {
+      "id": "pia6-003",
+      "pregunta": "En un entrenamiento con regularización, el Loss de validación permanece estable o mucho más bajo frente al de entrenamiento.",
+      "respuestas": {
+        "a": "Verdadero",
+        "b": "Falso"
+      },
+      "correcta": "a"
+    },
+    {
+      "id": "pia6-004",
+      "pregunta": "¿Qué herramienta de TensorBoard es de utilidad a la hora de aplicar optimización de hiperparámetros en un entrenamiento de deep learning?",
+      "respuestas": {
+        "a": "NeuroBoard.",
+        "b": "Ninguna de las anteriores.",
+        "c": "Hparams.",
+        "d": "Optiparams."
+      },
+      "correcta": "c"
+    },
+    {
+      "id": "pia6-005",
+      "pregunta": "\"Feature Extraction\" es una técnica en la que utilizamos un modelo pre-entrenado para extraer los patrones principales que dicho modelo detecta en las imágenes que le estamos pasando.",
+      "respuestas": {
+        "a": "Verdadero",
+        "b": "Falso"
+      },
+      "correcta": "a"
+    },
+    {
+      "id": "pia6-006",
+      "pregunta": "Para iniciar la visualización con TensorBoard, se lanza con la función mágica %tensorboard.",
+      "respuestas": {
+        "a": "Verdadero",
+        "b": "Falso"
+      },
+      "correcta": "a"
+    },
+    {
+      "id": "pia6-007",
+      "pregunta": "¿Qué técnica se utiliza para evitar el efecto borde en la operación convolucional?",
+      "respuestas": {
+        "a": "Batch Normalization.",
+        "b": "Regularización.",
+        "c": "Padding.",
+        "d": "Categorización."
+      },
+      "correcta": "c"
+    },
+    {
+      "id": "pia6-008",
+      "pregunta": "¿Qué técnica nos permite monitorizar el posible overfitting en un entrenamiento con Keras?",
+      "respuestas": {
+        "a": "Ninguna de las anteriores.",
+        "b": "Cambiar los datos de entrenamiento y los de test en cada epoch alternativamente.",
+        "c": "Aumentar mucho el número de epochs.",
+        "d": "Reservar datos de validación del dataset y utilizarlos en fit, como parámetro \"validation_data\"."
+      },
+      "correcta": "d"
+    },
+    {
+      "id": "pia6-009",
+      "pregunta": "La capa de max-pooling no afecta ni modifica la dimensión de profundidad de la red.",
+      "respuestas": {
+        "a": "Verdadero",
+        "b": "Falso"
+      },
+      "correcta": "a"
+    },
+    {
+      "id": "pia6-010",
+      "pregunta": "Al aplicar una capa de max-pooling no se puede utilizar stride.",
+      "respuestas": {
+        "a": "Verdadero",
+        "b": "Falso"
+      },
+      "correcta": "b"
+    },
+    {
+      "id": "pia6-011",
+      "pregunta": "¿Qué clase de Keras nos permite instanciar una capa neuronal recurrente?",
+      "respuestas": {
+        "a": "Dense.",
+        "b": "SimpleRNN.",
+        "c": "RecurrentLayer.",
+        "d": "ResNet."
+      },
+      "correcta": "b"
+    },
+    {
+      "id": "pia6-012",
+      "pregunta": "¿Es bueno, para evitar el overfitting en el deep learning, empezar por el modelo más reducido posible y luego ir aumentando capas o neuronas si es necesario?",
+      "respuestas": {
+        "a": "No, da igual.",
+        "b": "Sí, un modelo muy reducido tiene menos tendencia a “almacenar” información muy específica del entrenamiento.",
+        "c": "No, lo mejor es empezar por una red con muchas capas y muchas neuronas.",
+        "d": "Sí, cuanto más pequeño el modelo, menos error acumula."
+      },
+      "correcta": "b"
+    },
+    {
+      "id": "pia6-013",
+      "pregunta": "¿Cómo se aplica la normalización por lotes a un modelo de deep learning?",
+      "respuestas": {
+        "a": "Se añade un parámetro más al método compile batchnorm.",
+        "b": "Se añade una capa de la clase BatchNormalization tras una capa Dense o Conv2D.",
+        "c": "Ninguna de las anteriores.",
+        "d": "Se lanza la función batchN aplicada al modelo tras el entrenamiento.",
+        "e": "1."
+      },
+      "correcta": "b"
+    },
+    {
+      "id": "pia6-014",
+      "pregunta": "TensorBoard permite visualizar las métricas de Loss y accuracy tras el entrenamiento pero también durante el mismo.",
+      "respuestas": {
+        "a": "Verdadero",
+        "b": "Falso"
+      },
+      "correcta": "a"
+    },
+    {
+      "id": "pia6-015",
+      "pregunta": "¿En qué rango de valores suele estar el dropout rate?",
+      "respuestas": {
+        "a": "Entre 0,2 y 0,5.",
+        "b": "Entre 0 y 100.",
+        "c": "Entre 10 y 50.",
+        "d": "Entre 0,1 y 0,2."
+      },
+      "correcta": "a"
+    },
+    {
+      "id": "pia6-016",
+      "pregunta": "¿Para qué se suele hacer la división train-test de los datos en un entrenamiento de un modelo de deep learning?",
+      "respuestas": {
+        "a": "Se dividen para probar dos modelos diferentes y quedarnos con el mejor.",
+        "b": "Se utilizan los datos “train” en el entrenamiento y los datos “test” para la evaluación.",
+        "c": "Ninguna de las anteriores.",
+        "d": "Se usa solo parte de los datos para no tener que hacer muchos cálculos."
+      },
+      "correcta": "b"
+    },
+    {
+      "id": "pia6-017",
+      "pregunta": "Lo normal, en el entrenamiento de una red neuronal profunda, es que la precisión obtenida en el entrenamiento sea menor de la que tendremos con nuevos datos.",
+      "respuestas": {
+        "a": "Verdadero",
+        "b": "Falso"
+      },
+      "correcta": "b"
+    },
+    {
+      "id": "pia6-018",
+      "pregunta": "¿Qué parámetro hace que la red convolucional produzca un “desdoble” o aumento de número de coeficientes en el modelo?",
+      "respuestas": {
+        "a": "stride",
+        "b": "epochs",
+        "c": "output_depth",
+        "d": "units"
+      },
+      "correcta": "c"
+    },
+    {
+      "id": "pia6-019",
+      "pregunta": "¿Qué tipo de modelo combina dos redes que compiten en un juego de suma cero?",
+      "respuestas": {
+        "a": "Modelos clásicos.",
+        "b": "Modelos generativos adversarios o GAN.",
+        "c": "Modelos convolucionales.",
+        "d": "Modelos recurrentes."
+      },
+      "correcta": "b"
+    },
+    {
+      "id": "pia6-020",
+      "pregunta": "El dropout rate es la fracción de variables que quedan sin anular en la capa de red neuronal a la que se aplica el dropout.",
+      "respuestas": {
+        "a": "Verdadero",
+        "b": "Falso"
+      },
+      "correcta": "b"
+    },
+    {
+      "id": "pia6-021",
+      "pregunta": "¿A qué se refiere el parámetro de “profundidad” en una capa convolucional?",
+      "respuestas": {
+        "a": "Al alto de la imagen.",
+        "b": "Al ancho de la imagen.",
+        "c": "Al número de filtros que se van a aplicar sobre la misma imagen y que dará lugar a ese número de imágenes filtradas de salida.",
+        "d": "Ninguna de las anteriores."
+      },
+      "correcta": "c"
+    },
+    {
+      "id": "pia6-022",
+      "pregunta": "¿Cómo se aplica la técnica de dropout en Keras?",
+      "respuestas": {
+        "a": "Se añade una capa de la clase Dropout después de una de tipo Dense.",
+        "b": "Se incluye el parámetro dropout.",
+        "c": "No hace falta hacer nada, se aplica por defecto.",
+        "d": "True en el método compile.",
+        "e": "Se llama a la extensión Apply_Dropout al principio del código del notebook."
+      },
+      "correcta": "a"
+    },
+    {
+      "id": "pia6-023",
+      "pregunta": "¿Cuál de estas funcionalidades es característica de Tensorboard?",
+      "respuestas": {
+        "a": "Monitorizar de forma visual las métricas del entrenamiento.",
+        "b": "Representación del modelo de tipo grafo.",
+        "c": "Histogramas de los coeficientes del modelo.",
+        "d": "Todas las anteriores."
+      },
+      "correcta": "d"
+    },
+    {
+      "id": "pia6-024",
+      "pregunta": "Si iniciamos TensorBoard antes del entrenamiento, lo podremos monitorizar mientras éste va transcurriendo.",
+      "respuestas": {
+        "a": "Verdadero",
+        "b": "Falso"
+      },
+      "correcta": "a"
+    },
+    {
+      "id": "pia6-025",
+      "pregunta": "¿Qué redes han revolucionado el campo del reconocimiento de imagen y visión artificial?",
+      "respuestas": {
+        "a": "Redes neuronales convolucionales.",
+        "b": "Redes Bayesianas.",
+        "c": "Redes neuronales recurrentes.",
+        "d": "Redes de Pier-Lussac."
+      },
+      "correcta": "a"
+    },
+    {
+      "id": "pia6-026",
+      "pregunta": "El “overfitting” se da en un modelo de deep learning cuando los pesos de la red neuronal han llegado al mejor valor posible y aciertan siempre al 100%.",
+      "respuestas": {
+        "a": "Verdadero",
+        "b": "Falso"
+      },
+      "correcta": "b"
+    },
+    {
+      "id": "pia6-027",
+      "pregunta": "¿Cómo se identifican las dos técnicas de regularización más comunes en Keras?",
+      "respuestas": {
+        "a": "Todas las anteriores.",
+        "b": "L1 y L2.",
+        "c": "U1 y U2.",
+        "d": "R1 y R2."
+      },
+      "correcta": "b"
+    },
+    {
+      "id": "pia6-028",
+      "pregunta": "¿Para qué sirve la técnica de Batch Normalization o normalización por lotes?",
+      "respuestas": {
+        "a": "Para mejorar la convergencia del gradiente.",
+        "b": "Para depurar los errores del modelo.",
+        "c": "Para filtrar mejor las anomalías.",
+        "d": "Ninguna de las anteriores."
+      },
+      "correcta": "a"
+    },
+    {
+      "id": "pia6-029",
+      "pregunta": "¿Qué caracteriza a una neurona de una red neuronal con recurrencia?",
+      "respuestas": {
+        "a": "Se activa de forma permanente, independientemente de los valores de las variables de entrada.",
+        "b": "Ninguna de las anteriores.",
+        "c": "Siempre aplica los mismos pesos, recurrentemente.",
+        "d": "Utiliza como variables de entrada, no solo las de salida de la capa anterior, sino también su propia salida en la etapa temporal de cómputo anterior."
+      },
+      "correcta": "d"
+    },
+    {
+      "id": "pia6-030",
+      "pregunta": "¿De qué dimensiones suelen ser las ventanas que se usan en las capas convolucionales?",
+      "respuestas": {
+        "a": "3x3 o 5x5.",
+        "b": "1x1.",
+        "c": "10x10.",
+        "d": "No se usa ninguna ventana en la operación convolucional."
+      },
+      "correcta": "a"
+    }
+  ]
+}

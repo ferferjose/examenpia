@@ -1,0 +1,319 @@
+{
+  "title": "PIA Tema 5",
+  "preguntas": [
+    {
+      "id": "pia5-001",
+      "pregunta": "¿Qué método permite configurar parámetros para el entrenamiento?",
+      "respuestas": {
+        "a": "training()",
+        "b": "Ninguna de las anteriores",
+        "c": "layer()",
+        "d": "compile()"
+      },
+      "correcta": "d"
+    },
+    {
+      "id": "pia5-002",
+      "pregunta": "¿Qué representa el parámetro epochs, en el método fit()?",
+      "respuestas": {
+        "a": "El número de iteraciones de ejecución del optimizador.",
+        "b": "El número de capas del modelo.",
+        "c": "El número de neuronas del modelo.",
+        "d": "El número de muestras en que dividimos el dataset."
+      },
+      "correcta": "a"
+    },
+    {
+      "id": "pia5-003",
+      "pregunta": "¿Qué representa la función de coste o Loss?",
+      "respuestas": {
+        "a": "El valor estimado de la capacidad de cómputo necesaria para resolver el problema.",
+        "b": "El valor medio del error entre las variables de salida del modelo y las etiquetas reales.",
+        "c": "El valor medio de las diferencias entre los valores de entrada al modelo.",
+        "d": "El valor del coste en euros de ejecutar el modelo."
+      },
+      "correcta": "b"
+    },
+    {
+      "id": "pia5-004",
+      "pregunta": "Las funciones de activación permiten resolver problemas no lineales aplicando cálculos lineales, gracias al encendido o apagado de distintos perceptrones.",
+      "respuestas": {
+        "a": "Verdadero",
+        "b": "Falso"
+      },
+      "correcta": "a"
+    },
+    {
+      "id": "pia5-005",
+      "pregunta": "El objetivo del entrenamiento de una red neuronal profunda es encontrar el mínimo global de la función de coste o Loss.",
+      "respuestas": {
+        "a": "Verdadero",
+        "b": "Falso"
+      },
+      "correcta": "a"
+    },
+    {
+      "id": "pia5-006",
+      "pregunta": "¿Qué función de coste es la más indicada para problemas de clasificación binaria?",
+      "respuestas": {
+        "a": "Binary Crossentropy.",
+        "b": "Categorical Crossentropy.",
+        "c": "Ninguna de las anteriores.",
+        "d": "Sparse Categorical Crossentropy."
+      },
+      "correcta": "a"
+    },
+    {
+      "id": "pia5-007",
+      "pregunta": "El optimizador RMSprop converge más lentamente hacia el mínimo.",
+      "respuestas": {
+        "a": "Verdadero",
+        "b": "Falso"
+      },
+      "correcta": "b"
+    },
+    {
+      "id": "pia5-008",
+      "pregunta": "¿Qué método se encarga de llevar a cabo el entrenamiento de la DNN?",
+      "respuestas": {
+        "a": "Ninguno de los anteriores.",
+        "b": "train()",
+        "c": "fit()",
+        "d": "summary()"
+      },
+      "correcta": "c"
+    },
+    {
+      "id": "pia5-009",
+      "pregunta": "¿Cuál es la unidad básica de una red neuronal?",
+      "respuestas": {
+        "a": "Los coeficientes \"pesos\" o \"weights\".",
+        "b": "La función de coste.",
+        "c": "La ecuación cuadrática.",
+        "d": "El perceptrón."
+      },
+      "correcta": "d"
+    },
+    {
+      "id": "pia5-010",
+      "pregunta": "¿Qué valores van variando a medida que se va dando el entrenamiento y su configuración en cada iteración nos van dando un valor concreto de Loss?",
+      "respuestas": {
+        "a": "Los valores de las potencias de X.",
+        "b": "Los valores de X.",
+        "c": "Los valores de y.",
+        "d": "Los coeficientes w o \"pesos\" del modelo."
+      },
+      "correcta": "d"
+    },
+    {
+      "id": "pia5-011",
+      "pregunta": "En un problema de clasificación binaria, ¿cuántas neuronas o perceptrones debe tener la capa de salida?",
+      "respuestas": {
+        "a": "Una.",
+        "b": "Diez.",
+        "c": "Ninguna.",
+        "d": "Dos."
+      },
+      "correcta": "a"
+    },
+    {
+      "id": "pia5-012",
+      "pregunta": "La función de activación se aplica sobre el resultado del cálculo lineal en el perceptrón.",
+      "respuestas": {
+        "a": "Verdadero",
+        "b": "Falso"
+      },
+      "correcta": "a"
+    },
+    {
+      "id": "pia5-013",
+      "pregunta": "¿Qué clase utilizamos para crear una red neuronal simple?",
+      "respuestas": {
+        "a": "Layer.",
+        "b": "Ninguna de las anteriores.",
+        "c": "Dense.",
+        "d": "Network."
+      },
+      "correcta": "c"
+    },
+    {
+      "id": "pia5-014",
+      "pregunta": "¿Qué función de coste es la más indicada para problemas de clasificación múltiple con variables de salida de tipo categórico en formato one-hot encoding?",
+      "respuestas": {
+        "a": "Sparse Categorical Crossentropy.",
+        "b": "Ninguna de las anteriores.",
+        "c": "Categorical Crossentropy.",
+        "d": "Binary Crossentropy."
+      },
+      "correcta": "c"
+    },
+    {
+      "id": "pia5-015",
+      "pregunta": "¿Cómo se llama la técnica que nos permite encontrar o identificar el mínimo de la función de coste en una iteración del entrenamiento?",
+      "respuestas": {
+        "a": "Aislamiento del mínimo.",
+        "b": "Descenso del gradiente.",
+        "c": "Retorno del jedi.",
+        "d": "Derivada multivarianza."
+      },
+      "correcta": "b"
+    },
+    {
+      "id": "pia5-016",
+      "pregunta": "¿Cuál sería el orden de las capas en un modelo de DNN (red neuronal profunda)?",
+      "respuestas": {
+        "a": "Capa de entrada, capa de cálculo del error y una nueva capa de entrada.",
+        "b": "Capa de entrada, capas internas y capa de salida.",
+        "c": "Ninguna de las anteriores.",
+        "d": "Capa de entrada, capa de salida y capas de visualización."
+      },
+      "correcta": "b"
+    },
+    {
+      "id": "pia5-017",
+      "pregunta": "¿Qué clase utilizamos para crear las capas de un modelo DNN (red neuronal profunda)?",
+      "respuestas": {
+        "a": "Sequential.",
+        "b": "LogisticRegression.",
+        "c": "Neural.",
+        "d": "Layer."
+      },
+      "correcta": "d"
+    },
+    {
+      "id": "pia5-018",
+      "pregunta": "¿Cuál es la operación que realiza el perceptrón?",
+      "respuestas": {
+        "a": "Multiplicar el coeficiente \"a\" por \"y\".",
+        "b": "La función lineal.",
+        "c": "Usar coeficientes de tipo irracional multiplicando a \"x\".",
+        "d": "Ninguna de las anteriores."
+      },
+      "correcta": "b"
+    },
+    {
+      "id": "pia5-019",
+      "pregunta": "La función de activación Relu se suele utilizar siempre en las capas internas de un modelo basado en redes neuronales profundas.",
+      "respuestas": {
+        "a": "Verdadero",
+        "b": "Falso"
+      },
+      "correcta": "a"
+    },
+    {
+      "id": "pia5-020",
+      "pregunta": "¿Cuál es la diferencia clave de una red neuronal profunda respecto a otros modelos vistos?",
+      "respuestas": {
+        "a": "La estructura por capas.",
+        "b": "La utilización de la descomposición por serie de Fourier.",
+        "c": "El cálculo de la distancia a los K vecinos más cercanos.",
+        "d": "Que se ejecuta en un ordenador."
+      },
+      "correcta": "a"
+    },
+    {
+      "id": "pia5-021",
+      "pregunta": "En un problema de clasificación binaria, ¿qué función de activación se suele utilizar en la capa de salida?",
+      "respuestas": {
+        "a": "Sigmoid.",
+        "b": "Relu.",
+        "c": "Adam.",
+        "d": "MSE."
+      },
+      "correcta": "a"
+    },
+    {
+      "id": "pia5-022",
+      "pregunta": "En deep learning, lo más común es recurrir a cálculos de entropía cruzada para la minimización del error.",
+      "respuestas": {
+        "a": "Verdadero",
+        "b": "Falso"
+      },
+      "correcta": "a"
+    },
+    {
+      "id": "pia5-023",
+      "pregunta": "¿En qué tipo de problemas no sería necesario contar con función de activación en el perceptrón?",
+      "respuestas": {
+        "a": "En problemas de tipo exponencial.",
+        "b": "En problemas con dos o tres variables de entrada.",
+        "c": "En general no es necesaria.",
+        "d": "En problemas de tipo lineal."
+      },
+      "correcta": "d"
+    },
+    {
+      "id": "pia5-024",
+      "pregunta": "¿Qué función de activación es la más utilizada?",
+      "respuestas": {
+        "a": "Softmax.",
+        "b": "Sigmoid.",
+        "c": "Todas ellas.",
+        "d": "Relu."
+      },
+      "correcta": "d"
+    },
+    {
+      "id": "pia5-025",
+      "pregunta": "¿Qué función de coste es la más indicada para problemas de clasificación binaria o múltiple pero con variables de salida en formato de números enteros?",
+      "respuestas": {
+        "a": "Binary Crossentropy.",
+        "b": "Ninguna de las anteriores.",
+        "c": "Categorical Crossentropy.",
+        "d": "Sparse Categorical Crossentropy."
+      },
+      "correcta": "d"
+    },
+    {
+      "id": "pia5-026",
+      "pregunta": "¿Qué tipo de valor del ratio de aprendizaje puede provocar inestabilidad en el entrenamiento de un modelo?",
+      "respuestas": {
+        "a": "Es demasiado alto.",
+        "b": "Es igual al ratio de error.",
+        "c": "Es demasiado bajo.",
+        "d": "Es de tipo asíncrono."
+      },
+      "correcta": "a"
+    },
+    {
+      "id": "pia5-027",
+      "pregunta": "¿Qué parámetro clave debemos pasarle a una capa Dense obligatoriamente?",
+      "respuestas": {
+        "a": "y, el vector de los datos de salida.",
+        "b": "Weghts, el valor de partida para los coeficientes.",
+        "c": "Units, el número de perceptrones o neuronas de la red.",
+        "d": "X, el vector de los datos de entrada."
+      },
+      "correcta": "c"
+    },
+    {
+      "id": "pia5-028",
+      "pregunta": "¿Cuándo es necesario utilizar la capa Flatten en un modelo de DNN?",
+      "respuestas": {
+        "a": "Cuando los datos de entrada no son un array de una dimensión.",
+        "b": "Cuando las variables de entrada no son números enteros.",
+        "c": "Si estamos en un problema de detección de anomalías.",
+        "d": "Si la siguiente capa es de tipo Flubber."
+      },
+      "correcta": "a"
+    },
+    {
+      "id": "pia5-029",
+      "pregunta": "El número de neuronas que debe tener cada capa viene perfectamente determinado por una tabla que se puede consultar en la documentación de Keras.",
+      "respuestas": {
+        "a": "Verdadero",
+        "b": "Falso"
+      },
+      "correcta": "b"
+    },
+    {
+      "id": "pia5-030",
+      "pregunta": "El optimizador Adam presenta un mejor comportamiento general y se recomienda utilizarlo en tus primeros entrenamientos.",
+      "respuestas": {
+        "a": "Verdadero",
+        "b": "Falso"
+      },
+      "correcta": "a"
+    }
+  ]
+}

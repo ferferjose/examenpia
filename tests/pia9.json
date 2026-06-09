@@ -1,0 +1,315 @@
+{
+  "title": "PIA Tema 9",
+  "preguntas": [
+    {
+      "id": "pia9-001",
+      "pregunta": "¿Qué es el lienzo del modelo de negocio o Business Model Canvas?",
+      "respuestas": {
+        "a": "Ninguna de las anteriores.",
+        "b": "Es un esquema de nueve módulos en los que se plasma de forma sintetizada los parámetros clave de la idea de negocio.",
+        "c": "Es el plan de las finanzas y contabilidad de un negocio que ya está en funcionamiento.",
+        "d": "Es un documento de muchas páginas con todos los aspectos del negocio debidamente desarrollados."
+      },
+      "correcta": "b"
+    },
+    {
+      "id": "pia9-002",
+      "pregunta": "¿Cuál es el concepto clave de la tecnología Blockchain?",
+      "respuestas": {
+        "a": "La descentralización.",
+        "b": "Que utiliza internet.",
+        "c": "Ninguna de las anteriores.",
+        "d": "Que solo se puede usar con un ordenador."
+      },
+      "correcta": "a"
+    },
+    {
+      "id": "pia9-003",
+      "pregunta": "¿Cuál de estos elementos podemos considerar que es el 'cerebro' de un robot?",
+      "respuestas": {
+        "a": "Los robots no tienen 'cerebro'.",
+        "b": "La unidad de control o placa controladora.",
+        "c": "Los actuadores.",
+        "d": "Los sensores."
+      },
+      "correcta": "b"
+    },
+    {
+      "id": "pia9-004",
+      "pregunta": "¿Con cuál de estas tecnologías converge principalmente el IoT?",
+      "respuestas": {
+        "a": "Robótica.",
+        "b": "Con todas ellas.",
+        "c": "Cloud.",
+        "d": "Telecomunicaciones."
+      },
+      "correcta": "b"
+    },
+    {
+      "id": "pia9-005",
+      "pregunta": "Los sensores de un robot son los elementos que transforman la energía eléctrica en movimiento.",
+      "respuestas": {
+        "a": "Verdadero",
+        "b": "Falso"
+      },
+      "correcta": "b"
+    },
+    {
+      "id": "pia9-006",
+      "pregunta": "El modelo de negocio es una herramienta previa al plan de negocio que te permitirá definir con claridad qué vas a ofrecer al mercado, cómo lo vas a hacer, a quién se lo vas a vender, cómo se lo vas a vender y de qué forma vas a generar ingresos.",
+      "respuestas": {
+        "a": "Verdadero",
+        "b": "Falso"
+      },
+      "correcta": "a"
+    },
+    {
+      "id": "pia9-007",
+      "pregunta": "¿Qué es un token, en el ámbito blockchain?",
+      "respuestas": {
+        "a": "Es la criptomoneda asociada a esa red.",
+        "b": "Se refiere a cada nodo que tiene una copia de la cadena.",
+        "c": "Es el ente que queda reconocido para administrar la red.",
+        "d": "Ninguna de las anteriores."
+      },
+      "correcta": "a"
+    },
+    {
+      "id": "pia9-008",
+      "pregunta": "¿Cuáles son los actuadores más utilizados en el ámbito industrial?",
+      "respuestas": {
+        "a": "Motores de corriente continua y motores paso a paso.",
+        "b": "Zumbadores.",
+        "c": "Actuadores neumáticos.",
+        "d": "Ninguno de los anteriores."
+      },
+      "correcta": "a"
+    },
+    {
+      "id": "pia9-009",
+      "pregunta": "Una empresa que utiliza la computación en la nube o 'cloud', tiene un nivel de seguridad muy bajo y su infraestructura se cae continuamente.",
+      "respuestas": {
+        "a": "Verdadero",
+        "b": "Falso"
+      },
+      "correcta": "b"
+    },
+    {
+      "id": "pia9-010",
+      "pregunta": "El Edge Computing comprende el conjunto de técnicas orientadas al tratamiento, análisis y explotación de los datos en un nodo conectado a la nube pero en el entorno local más cercano al cliente.",
+      "respuestas": {
+        "a": "Verdadero",
+        "b": "Falso"
+      },
+      "correcta": "a"
+    },
+    {
+      "id": "pia9-011",
+      "pregunta": "¿A qué se refiere la palabra “cloud” aplicada al ámbito digital?",
+      "respuestas": {
+        "a": "A una aplicación de Microsoft que se llama así.",
+        "b": "A un tipo de ataque cibernético que solo se hace los días de lluvia.",
+        "c": "A la computación en la nube.",
+        "d": "Ninguna de las anteriores."
+      },
+      "correcta": "c"
+    },
+    {
+      "id": "pia9-012",
+      "pregunta": "La convergencia digital que se dio en el ámbito de las comunicaciones que antes estaban separadas en voz telefónica, datos y video...",
+      "respuestas": {
+        "a": "Pasó a llamarse comunicaciones reunidas.",
+        "b": "No duró mucho.",
+        "c": "Propició que todos los dispositivos comenzasen a usar el protocolo IP.",
+        "d": "Ninguna de las anteriores."
+      },
+      "correcta": "c"
+    },
+    {
+      "id": "pia9-013",
+      "pregunta": "¿Qué capa de servicio de la nube ofrece aplicaciones completas bajo demanda?",
+      "respuestas": {
+        "a": "IaaS (Infraestructure as a Service)",
+        "b": "PaaS (Platform as a Service)",
+        "c": "SaaS (Software as a Service)",
+        "d": "Ninguna de las anteriores."
+      },
+      "correcta": "c"
+    },
+    {
+      "id": "pia9-014",
+      "pregunta": "En las nubes públicas, los entornos se dividen y se redistribuyen entre varios usuarios.",
+      "respuestas": {
+        "a": "Verdadero",
+        "b": "Falso"
+      },
+      "correcta": "a"
+    },
+    {
+      "id": "pia9-015",
+      "pregunta": "¿Se utiliza la robótica en la agricultura?",
+      "respuestas": {
+        "a": "No, los robots pueden dañar las cosechas.",
+        "b": "Sí, tanto en vigilancia como en tratamiento y recolección de cosechas.",
+        "c": "Sí, pero solo en vigilancia.",
+        "d": "No, aún no está tan avanzada la robótica."
+      },
+      "correcta": "b"
+    },
+    {
+      "id": "pia9-016",
+      "pregunta": "La robótica industrial lleva, desde sus comienzos, sin variar demasiado en su alcance y aplicaciones. Está muy lejos de igualar el trabajo del ser humano.",
+      "respuestas": {
+        "a": "Verdadero",
+        "b": "Falso"
+      },
+      "correcta": "b"
+    },
+    {
+      "id": "pia9-017",
+      "pregunta": "El concepto actual de convergencia tecnológica se refiere a:",
+      "respuestas": {
+        "a": "La sinergia entre las distintas tecnologías exponenciales.",
+        "b": "La gente que se ha vuelto cyborg.",
+        "c": "La tendencia de que todo el mundo piense con una sola mente digital única.",
+        "d": "Unificar todos los mapas del mundo."
+      },
+      "correcta": "a"
+    },
+    {
+      "id": "pia9-018",
+      "pregunta": "Las nubes se vuelven privadas cuando la infraestructura de TI subyacente se destina a un solo cliente con acceso completamente aislado.",
+      "respuestas": {
+        "a": "Verdadero",
+        "b": "Falso"
+      },
+      "correcta": "a"
+    },
+    {
+      "id": "pia9-019",
+      "pregunta": "¿Cuáles son los principales tipos de nubes que se utilizan?",
+      "respuestas": {
+        "a": "Nubes abiertas y cerradas.",
+        "b": "Nubes públicas, privadas e híbridas.",
+        "c": "Nubes públicas, semi-públicas y federaciones de datos.",
+        "d": "Nubes oficiales y nubes no oficiales."
+      },
+      "correcta": "b"
+    },
+    {
+      "id": "pia9-020",
+      "pregunta": "¿Qué capa de servicio de la nube ofrece un entorno de desarrollo con módulos de servicio?",
+      "respuestas": {
+        "a": "Ninguna de las anteriores.",
+        "b": "IaaS (Infraestructure as a Service)",
+        "c": "PaaS (Platform as a Service)",
+        "d": "SaaS (Software as a Service)"
+      },
+      "correcta": "c"
+    },
+    {
+      "id": "pia9-021",
+      "pregunta": "En la computación cuántica, los qubits solo pueden adoptar los estados de 0 o 1.",
+      "respuestas": {
+        "a": "Verdadero",
+        "b": "Falso"
+      },
+      "correcta": "b"
+    },
+    {
+      "id": "pia9-022",
+      "pregunta": "¿Qué capa de servicio de la nube ofrece recursos de servidor en bruto a través de la red?",
+      "respuestas": {
+        "a": "IaaS (Infraestructure as a Service)",
+        "b": "Ninguna de las anteriores.",
+        "c": "PaaS (Platform as a Service)",
+        "d": "SaaS (Software as a Service)"
+      },
+      "correcta": "a"
+    },
+    {
+      "id": "pia9-023",
+      "pregunta": "¿Se puede programar inteligencia artificial en un ordenador cuántico?",
+      "respuestas": {
+        "a": "No, es imposible escribir un algoritmo cuántico para aprendizaje automático.",
+        "b": "No, aunque hay algoritmos de aprendizaje automático cuántico, nunca se podrán ejecutar en un ordenador cuántico.",
+        "c": "Sí, ya es posible escribir algoritmos cuánticos de aprendizaje automático, y pronto se ejecutarán en ordenadores cuánticos.",
+        "d": "Sí, ya hay aplicaciones que lo usan."
+      },
+      "correcta": "c"
+    },
+    {
+      "id": "pia9-024",
+      "pregunta": "¿A qué parte de la arquitectura de un robot pertenece el sensor de luz?",
+      "respuestas": {
+        "a": "A la de Diseño.",
+        "b": "A ninguna. Los robots no llevan sensores de luz.",
+        "c": "A la de la electrónica o hardware.",
+        "d": "A la del software."
+      },
+      "correcta": "c"
+    },
+    {
+      "id": "pia9-025",
+      "pregunta": "El concepto de convergencia digital, tradicionalmente se ha referido a:",
+      "respuestas": {
+        "a": "La brecha entre la gente que sabía usar internet y la que no.",
+        "b": "Un partido político.",
+        "c": "La interconexión de tecnologías de la computación e información, contenido multimedia y redes de comunicaciones a través de internet.",
+        "d": "La conjunción de todos los lenguajes de programación."
+      },
+      "correcta": "c"
+    },
+    {
+      "id": "pia9-026",
+      "pregunta": "¿Para qué se solían utilizar los robots en sus primeros años en la industria?",
+      "respuestas": {
+        "a": "Para grabar en video todo lo que pasaba en la fábrica.",
+        "b": "En las tareas más críticas y delicadas del proceso productivo.",
+        "c": "En tareas repetitivas que no requerían demasiada precisión.",
+        "d": "Para animar a los operarios en las fábricas."
+      },
+      "correcta": "c"
+    },
+    {
+      "id": "pia9-027",
+      "pregunta": "Una organización que usa el cloud, tiene una infraestructura basada en:",
+      "respuestas": {
+        "a": "Ninguna de las anteriores.",
+        "b": "Un servicio dado a través de internet, por un proveedor que gestiona y mantiene uno o varios centros de datos.",
+        "c": "Varios servidores propios en el sótano del edificio.",
+        "d": "Un servidor situado en la parte más alta del edificio."
+      },
+      "correcta": "b"
+    },
+    {
+      "id": "pia9-028",
+      "pregunta": "IoT o el Internet de las Cosas, es el concepto que agrupa tecnologías, protocolos y dispositivos que permiten que los objetos estén conectados a internet.",
+      "respuestas": {
+        "a": "Verdadero",
+        "b": "Falso"
+      },
+      "correcta": "a"
+    },
+    {
+      "id": "pia9-029",
+      "pregunta": "¿A qué se refiere el concepto de Industria 4.0?",
+      "respuestas": {
+        "a": "Al sector industrial de la fabricación de ropa, que tiene el código 4.",
+        "b": "Ninguna de las anteriores.",
+        "c": "A la automatización de procesos en la industria que se han optimizado con tecnologías como la robótica, el internet de las cosas, la nube y la inteligencia artificial.",
+        "d": "A una fábrica que tiene 4 naves o más."
+      },
+      "correcta": "c"
+    },
+    {
+      "id": "pia9-030",
+      "pregunta": "La computación en la nube consiste en la disponibilidad de recursos de computación y contenidos digitales a través de la red de internet, encontrándose éstos en un estado semi-deslocalizado.",
+      "respuestas": {
+        "a": "Verdadero",
+        "b": "Falso"
+      },
+      "correcta": "a"
+    }
+  ]
+}
